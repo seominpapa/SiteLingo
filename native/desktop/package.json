@@ -1,0 +1,7 @@
+{
+  "name": "sitelingo-desktop",
+  "version": "0.2.0",
+  "private": true,
+  "main": "main.cjs",
+  "homepage": "https://sitelingo-staging.sjkwak300.workers.dev/"
+}

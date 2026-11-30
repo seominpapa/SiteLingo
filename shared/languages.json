@@ -1,0 +1,10 @@
+{
+  "input": [
+    "ar", "af", "az", "be", "bn", "bs", "bg", "ca", "zh", "hr", "cs", "da", "nl", "dz", "en", "eo",
+    "et", "eu", "fa", "fi", "fil", "fr", "gl", "de", "el", "gu", "ht", "haw", "he", "hi", "hu", "hy",
+    "id", "it", "ja", "jv", "ka", "kk", "ko", "ku", "la", "lv", "lt", "mk", "ms", "ml", "mi", "mn",
+    "my", "ne", "no", "nn", "pl", "pt", "pa", "ro", "ru", "sr", "sn", "sk", "sl", "sq", "es", "sw",
+    "sv", "tl", "te", "th", "tr", "uk", "uz", "vi", "cy", "yo"
+  ],
+  "output": ["es", "pt", "fr", "ja", "ru", "zh", "de", "ko", "hi", "id", "vi", "it", "en"]
+}

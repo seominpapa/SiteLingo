@@ -1,0 +1,23 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  objectVersion = 56;
+  objects = {
+    9D0000000000000000000001 = { isa = PBXProject; attributes = { LastUpgradeCheck = 2720; }; buildConfigurationList = 9D0000000000000000000010; compatibilityVersion = "Xcode 14.0"; developmentRegion = ko; knownRegions = (ko, Base); mainGroup = 9D0000000000000000000002; productRefGroup = 9D0000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (9D0000000000000000000004); };
+    9D0000000000000000000002 = { isa = PBXGroup; children = (9D0000000000000000000005,9D0000000000000000000006,9D0000000000000000000003); sourceTree = "<group>"; };
+    9D0000000000000000000003 = { isa = PBXGroup; children = (9D0000000000000000000007); name = Products; sourceTree = "<group>"; };
+    9D0000000000000000000004 = { isa = PBXNativeTarget; buildConfigurationList = 9D0000000000000000000011; buildPhases = (9D0000000000000000000008); buildRules = (); dependencies = (); name = SiteLingo; productName = SiteLingo; productReference = 9D0000000000000000000007; productType = "com.apple.product-type.application"; };
+    9D0000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteLingo.swift; sourceTree = "<group>"; };
+    9D0000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+    9D0000000000000000000007 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = SiteLingo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    9D0000000000000000000008 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (9D0000000000000000000009); runOnlyForDeploymentPostprocessing = 0; };
+    9D0000000000000000000009 = { isa = PBXBuildFile; fileRef = 9D0000000000000000000005; };
+    9D0000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (9D0000000000000000000012,9D0000000000000000000013); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    9D0000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (9D0000000000000000000014,9D0000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    9D0000000000000000000012 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; }; name = Debug; };
+    9D0000000000000000000013 = { isa = XCBuildConfiguration; buildSettings = { IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; }; name = Release; };
+    9D0000000000000000000014 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.seominpapa.sitelingo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+    9D0000000000000000000015 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.seominpapa.sitelingo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+  };
+  rootObject = 9D0000000000000000000001;
+}

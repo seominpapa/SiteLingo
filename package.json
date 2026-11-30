@@ -1,0 +1,36 @@
+{
+  "name": "sitelingo",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test test/server.test.mjs test/pcm.test.mjs",
+    "test:browser": "node --test test/browser.test.mjs",
+    "test:live": "node --env-file-if-exists=.env test/live.mjs",
+    "build:cloud": "npm run build && node cloud/bundle.mjs && node cloud/pack-assets.mjs",
+    "deploy:staging": "node --env-file-if-exists=.env.staging cloud/deploy.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.62.0",
+    "pdfjs-dist": "6.4.299",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.65.1",
+    "typescript": "6.0.3",
+    "vite": "8.3.8",
+    "rolldown": "1.2.19"
+  }
+}
